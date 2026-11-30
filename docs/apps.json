@@ -1,8 +1,85 @@
 {
   "siteTitle": "App 分发",
   "publicUrl": "https://xiaoli55979.github.io/ipa_install",
-  "generatedAt": "2026-11-30T14:08:37.264Z",
+  "generatedAt": "2026-11-30T14:10:07.275Z",
   "apps": [
+    {
+      "id": "quickchat",
+      "name": "快聊",
+      "icon": "https://xiaoli55979.github.io/ipa_install/icons/quickchat-ios.png",
+      "ios": [
+        {
+          "bundleId": "com.quickchat.cn.dev",
+          "version": "1.0.9",
+          "uploadedAt": "2026-08-20T10:52:07Z",
+          "tag": "quickchat-mobile-1.0.9",
+          "releaseName": "quickchat-mobile-1.0.9",
+          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
+          "file": "quickchat-mobile_1.0.9.ipa",
+          "size": 43191866,
+          "downloadCount": 139,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.ipa",
+          "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-quickchat-mobile-1.0.9.plist",
+          "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-quickchat-mobile-1.0.9.plist"
+        },
+        {
+          "bundleId": "com.quickchat.cn.dev",
+          "version": "1.0.6",
+          "uploadedAt": "2026-07-19T14:28:36Z",
+          "tag": "快聊-mobile-1.0.6",
+          "releaseName": "快聊-mobile-1.0.6",
+          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
+          "file": "quickchat-mobile_1.0.6.ipa",
+          "size": 48595622,
+          "downloadCount": 172,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.ipa",
+          "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-__-mobile-1.0.6.plist",
+          "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-__-mobile-1.0.6.plist"
+        }
+      ],
+      "android": [
+        {
+          "bundleId": "com.imqiuliao.cn",
+          "version": "1.0.13",
+          "uploadedAt": "2026-11-30T14:09:05Z",
+          "tag": "quickchat-mobile-1.0.13",
+          "releaseName": "quickchat-mobile-1.0.13",
+          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.13\n\n- `quickchat-mobile_1.0.13.apk`\n\n构建时间: 2026-11-30 23:06:59 JST",
+          "file": "quickchat-mobile_1.0.13.apk",
+          "size": 172928680,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.13/quickchat-mobile_1.0.13.apk"
+        },
+        {
+          "bundleId": "com.quickchat.cn",
+          "version": "1.0.9",
+          "uploadedAt": "2026-08-20T10:53:22Z",
+          "tag": "quickchat-mobile-1.0.9",
+          "releaseName": "quickchat-mobile-1.0.9",
+          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
+          "file": "quickchat-mobile_1.0.9.apk",
+          "size": 168088303,
+          "downloadCount": 139,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.apk"
+        },
+        {
+          "bundleId": "com.quickchat.cn",
+          "version": "1.0.6",
+          "uploadedAt": "2026-07-19T14:28:35Z",
+          "tag": "快聊-mobile-1.0.6",
+          "releaseName": "快聊-mobile-1.0.6",
+          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
+          "file": "quickchat-mobile_1.0.6.apk",
+          "size": 168038507,
+          "downloadCount": 181,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.apk"
+        }
+      ],
+      "mac": [],
+      "win": [],
+      "showPlatformBundleIds": true,
+      "latestAt": "2026-11-30T14:09:05Z"
+    },
     {
       "id": "com.jt8.cn",
       "name": "808",
@@ -489,71 +566,6 @@
       "win": [],
       "showPlatformBundleIds": false,
       "latestAt": "2026-10-17T11:44:12Z"
-    },
-    {
-      "id": "quickchat",
-      "name": "快聊",
-      "icon": "https://xiaoli55979.github.io/ipa_install/icons/quickchat-ios.png",
-      "ios": [
-        {
-          "bundleId": "com.quickchat.cn.dev",
-          "version": "1.0.9",
-          "uploadedAt": "2026-08-20T10:52:07Z",
-          "tag": "quickchat-mobile-1.0.9",
-          "releaseName": "quickchat-mobile-1.0.9",
-          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
-          "file": "quickchat-mobile_1.0.9.ipa",
-          "size": 43191866,
-          "downloadCount": 139,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.ipa",
-          "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-quickchat-mobile-1.0.9.plist",
-          "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-quickchat-mobile-1.0.9.plist"
-        },
-        {
-          "bundleId": "com.quickchat.cn.dev",
-          "version": "1.0.6",
-          "uploadedAt": "2026-07-19T14:28:36Z",
-          "tag": "快聊-mobile-1.0.6",
-          "releaseName": "快聊-mobile-1.0.6",
-          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
-          "file": "quickchat-mobile_1.0.6.ipa",
-          "size": 48595622,
-          "downloadCount": 172,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.ipa",
-          "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-__-mobile-1.0.6.plist",
-          "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-__-mobile-1.0.6.plist"
-        }
-      ],
-      "android": [
-        {
-          "bundleId": "com.quickchat.cn",
-          "version": "1.0.9",
-          "uploadedAt": "2026-08-20T10:53:22Z",
-          "tag": "quickchat-mobile-1.0.9",
-          "releaseName": "quickchat-mobile-1.0.9",
-          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
-          "file": "quickchat-mobile_1.0.9.apk",
-          "size": 168088303,
-          "downloadCount": 139,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.apk"
-        },
-        {
-          "bundleId": "com.quickchat.cn",
-          "version": "1.0.6",
-          "uploadedAt": "2026-07-19T14:28:35Z",
-          "tag": "快聊-mobile-1.0.6",
-          "releaseName": "快聊-mobile-1.0.6",
-          "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
-          "file": "quickchat-mobile_1.0.6.apk",
-          "size": 168038507,
-          "downloadCount": 181,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.apk"
-        }
-      ],
-      "mac": [],
-      "win": [],
-      "showPlatformBundleIds": true,
-      "latestAt": "2026-08-20T10:53:22Z"
     },
     {
       "id": "com.tfsystem.cn",
