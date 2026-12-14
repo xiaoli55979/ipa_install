@@ -1,7 +1,7 @@
 {
   "siteTitle": "App 分发",
   "publicUrl": "https://xiaoli55979.github.io/ipa_install",
-  "generatedAt": "2026-12-14T10:24:48.516Z",
+  "generatedAt": "2026-12-14T10:26:45.430Z",
   "apps": [
     {
       "id": "com.jiliaoim.cn",
@@ -16,7 +16,7 @@
           "uploadedAt": "2026-12-14T10:19:50Z",
           "tag": "1.1.43",
           "releaseName": "1.1.43",
-          "notes": "Auto published PC version 1.1.43\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
+          "notes": "服务器 ID、登录流程和系统通知更新。\n\n- 登录页改为先填写并验证服务器 ID，验证通过后再显示账号登录表单。\n- 多开窗口时每个窗口单独记录服务器 ID，接口请求和长连接按发出请求的窗口带上对应的服务器 ID；已登录窗口的标题显示服务器 ID。\n- 系统通知按发出通知的窗口归属：点击通知唤起对应窗口，只打开这条通知对应的会话；不同窗口的通知互不关闭。托盘和程序坞的未读数按各窗口相加。\n- macOS 窗口恢复阴影边框。\n\n已通过 75 项单元测试、32 项桌面端启动测试、生产构建和 Windows 打包程序启动检查；Mac 本地包已在 Apple 芯片 Mac 上安装启动检查。\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
           "file": "YunXiaoLiao-1.1.43-x64.dmg",
           "size": 176172667,
           "downloadCount": 0,
@@ -42,7 +42,7 @@
           "uploadedAt": "2026-12-14T10:12:48Z",
           "tag": "1.1.43",
           "releaseName": "1.1.43",
-          "notes": "Auto published PC version 1.1.43\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
+          "notes": "服务器 ID、登录流程和系统通知更新。\n\n- 登录页改为先填写并验证服务器 ID，验证通过后再显示账号登录表单。\n- 多开窗口时每个窗口单独记录服务器 ID，接口请求和长连接按发出请求的窗口带上对应的服务器 ID；已登录窗口的标题显示服务器 ID。\n- 系统通知按发出通知的窗口归属：点击通知唤起对应窗口，只打开这条通知对应的会话；不同窗口的通知互不关闭。托盘和程序坞的未读数按各窗口相加。\n- macOS 窗口恢复阴影边框。\n\n已通过 75 项单元测试、32 项桌面端启动测试、生产构建和 Windows 打包程序启动检查；Mac 本地包已在 Apple 芯片 Mac 上安装启动检查。\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
           "file": "YunXiaoLiao-Setup-1.1.43-x64.zip",
           "size": 193072051,
           "downloadCount": 0,
