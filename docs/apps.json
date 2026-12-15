@@ -1,7 +1,7 @@
 {
   "siteTitle": "App 分发",
   "publicUrl": "https://xiaoli55979.github.io/ipa_install",
-  "generatedAt": "2026-12-14T11:36:58.006Z",
+  "generatedAt": "2026-12-15T01:58:03.367Z",
   "apps": [
     {
       "id": "com.jiliaoim.cn",
@@ -12,6 +12,18 @@
       "mac": [
         {
           "bundleId": "com.jiliaoim.cn",
+          "version": "1.1.46",
+          "uploadedAt": "2026-12-15T01:54:24Z",
+          "tag": "1.1.46",
+          "releaseName": "1.1.46",
+          "notes": "Auto published PC version 1.1.46\n\nSource branch: main\nSource commit: 2c99c79504c1c4abe22ba74ea2ef558cb0d942f7\nBuild time: 2026-12-15 10:54:37 JST\n\n- `YunXiaoLiao-1.1.46-x64.dmg`\n- `YunXiaoLiao-1.1.46-x64.zip`\n- `YunXiaoLiao-Setup-1.1.46-x64.exe`\n- `YunXiaoLiao-Setup-1.1.46-x64.zip`\n",
+          "file": "YunXiaoLiao-1.1.46-x64.dmg",
+          "size": 176166164,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.46/YunXiaoLiao-1.1.46-x64.dmg"
+        },
+        {
+          "bundleId": "com.jiliaoim.cn",
           "version": "1.1.45",
           "uploadedAt": "2026-12-14T11:33:11Z",
           "tag": "1.1.45",
@@ -19,7 +31,7 @@
           "notes": "Auto published PC version 1.1.45\n\nSource branch: main\nSource commit: 2a431c2bfaa6ce2c8df1c0798b2de100eef61350\nBuild time: 2026-12-14 20:34:29 JST\n\n- `YunXiaoLiao-1.1.45-x64.dmg`\n- `YunXiaoLiao-1.1.45-x64.zip`\n- `YunXiaoLiao-Setup-1.1.45-x64.exe`\n- `YunXiaoLiao-Setup-1.1.45-x64.zip`\n",
           "file": "YunXiaoLiao-1.1.45-x64.dmg",
           "size": 176165177,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.45/YunXiaoLiao-1.1.45-x64.dmg"
         },
         {
@@ -33,21 +45,45 @@
           "size": 176172605,
           "downloadCount": 2,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.44/YunXiaoLiao-1.1.44-x64.dmg"
-        },
-        {
-          "bundleId": "com.jiliaoim.cn",
-          "version": "1.1.43",
-          "uploadedAt": "2026-12-14T10:19:50Z",
-          "tag": "1.1.43",
-          "releaseName": "1.1.43",
-          "notes": "服务器 ID、登录流程和系统通知更新。\n\n- 登录页改为先填写并验证服务器 ID，验证通过后再显示账号登录表单。\n- 多开窗口时每个窗口单独记录服务器 ID，接口请求和长连接按发出请求的窗口带上对应的服务器 ID；已登录窗口的标题显示服务器 ID。\n- 系统通知按发出通知的窗口归属：点击通知唤起对应窗口，只打开这条通知对应的会话；不同窗口的通知互不关闭。托盘和程序坞的未读数按各窗口相加。\n- macOS 窗口恢复阴影边框。\n\n已通过 75 项单元测试、32 项桌面端启动测试、生产构建和 Windows 打包程序启动检查；Mac 本地包已在 Apple 芯片 Mac 上安装启动检查。\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
-          "file": "YunXiaoLiao-1.1.43-x64.dmg",
-          "size": 176172667,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.43/YunXiaoLiao-1.1.43-x64.dmg"
         }
       ],
       "win": [
+        {
+          "bundleId": "com.jiliaoim.cn",
+          "version": "1.1.46",
+          "uploadedAt": "2026-12-15T01:54:23Z",
+          "tag": "1.1.46",
+          "releaseName": "1.1.46",
+          "notes": "Auto published PC version 1.1.46\n\nSource branch: main\nSource commit: 2c99c79504c1c4abe22ba74ea2ef558cb0d942f7\nBuild time: 2026-12-15 10:54:37 JST\n\n- `YunXiaoLiao-1.1.46-x64.dmg`\n- `YunXiaoLiao-1.1.46-x64.zip`\n- `YunXiaoLiao-Setup-1.1.46-x64.exe`\n- `YunXiaoLiao-Setup-1.1.46-x64.zip`\n",
+          "file": "YunXiaoLiao-1.1.46-x64.zip",
+          "size": 169970813,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.46/YunXiaoLiao-1.1.46-x64.zip"
+        },
+        {
+          "bundleId": "com.jiliaoim.cn",
+          "version": "1.1.46",
+          "uploadedAt": "2026-12-15T01:51:37Z",
+          "tag": "1.1.46",
+          "releaseName": "1.1.46",
+          "notes": "Auto published PC version 1.1.46\n\nSource branch: main\nSource commit: 2c99c79504c1c4abe22ba74ea2ef558cb0d942f7\nBuild time: 2026-12-15 10:54:37 JST\n\n- `YunXiaoLiao-1.1.46-x64.dmg`\n- `YunXiaoLiao-1.1.46-x64.zip`\n- `YunXiaoLiao-Setup-1.1.46-x64.exe`\n- `YunXiaoLiao-Setup-1.1.46-x64.zip`\n",
+          "file": "YunXiaoLiao-Setup-1.1.46-x64.zip",
+          "size": 193081702,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.46/YunXiaoLiao-Setup-1.1.46-x64.zip"
+        },
+        {
+          "bundleId": "com.jiliaoim.cn",
+          "version": "1.1.46",
+          "uploadedAt": "2026-12-15T01:51:35Z",
+          "tag": "1.1.46",
+          "releaseName": "1.1.46",
+          "notes": "Auto published PC version 1.1.46\n\nSource branch: main\nSource commit: 2c99c79504c1c4abe22ba74ea2ef558cb0d942f7\nBuild time: 2026-12-15 10:54:37 JST\n\n- `YunXiaoLiao-1.1.46-x64.dmg`\n- `YunXiaoLiao-1.1.46-x64.zip`\n- `YunXiaoLiao-Setup-1.1.46-x64.exe`\n- `YunXiaoLiao-Setup-1.1.46-x64.zip`\n",
+          "file": "YunXiaoLiao-Setup-1.1.46-x64.exe",
+          "size": 138062362,
+          "downloadCount": 0,
+          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.46/YunXiaoLiao-Setup-1.1.46-x64.exe"
+        },
         {
           "bundleId": "com.jiliaoim.cn",
           "version": "1.1.45",
@@ -57,7 +93,7 @@
           "notes": "Auto published PC version 1.1.45\n\nSource branch: main\nSource commit: 2a431c2bfaa6ce2c8df1c0798b2de100eef61350\nBuild time: 2026-12-14 20:34:29 JST\n\n- `YunXiaoLiao-1.1.45-x64.dmg`\n- `YunXiaoLiao-1.1.45-x64.zip`\n- `YunXiaoLiao-Setup-1.1.45-x64.exe`\n- `YunXiaoLiao-Setup-1.1.45-x64.zip`\n",
           "file": "YunXiaoLiao-Setup-1.1.45-x64.zip",
           "size": 193080652,
-          "downloadCount": 0,
+          "downloadCount": 1,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.45/YunXiaoLiao-Setup-1.1.45-x64.zip"
         },
         {
@@ -69,7 +105,7 @@
           "notes": "Auto published PC version 1.1.45\n\nSource branch: main\nSource commit: 2a431c2bfaa6ce2c8df1c0798b2de100eef61350\nBuild time: 2026-12-14 20:34:29 JST\n\n- `YunXiaoLiao-1.1.45-x64.dmg`\n- `YunXiaoLiao-1.1.45-x64.zip`\n- `YunXiaoLiao-Setup-1.1.45-x64.exe`\n- `YunXiaoLiao-Setup-1.1.45-x64.zip`\n",
           "file": "YunXiaoLiao-Setup-1.1.45-x64.exe",
           "size": 138061471,
-          "downloadCount": 0,
+          "downloadCount": 3,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.45/YunXiaoLiao-Setup-1.1.45-x64.exe"
         },
         {
@@ -81,7 +117,7 @@
           "notes": "Auto published PC version 1.1.45\n\nSource branch: main\nSource commit: 2a431c2bfaa6ce2c8df1c0798b2de100eef61350\nBuild time: 2026-12-14 20:34:29 JST\n\n- `YunXiaoLiao-1.1.45-x64.dmg`\n- `YunXiaoLiao-1.1.45-x64.zip`\n- `YunXiaoLiao-Setup-1.1.45-x64.exe`\n- `YunXiaoLiao-Setup-1.1.45-x64.zip`\n",
           "file": "YunXiaoLiao-1.1.45-x64.zip",
           "size": 169969484,
-          "downloadCount": 0,
+          "downloadCount": 3,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.45/YunXiaoLiao-1.1.45-x64.zip"
         },
         {
@@ -119,22 +155,10 @@
           "size": 169960186,
           "downloadCount": 3,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.44/YunXiaoLiao-1.1.44-x64.zip"
-        },
-        {
-          "bundleId": "com.jiliaoim.cn",
-          "version": "1.1.43",
-          "uploadedAt": "2026-12-14T10:12:48Z",
-          "tag": "1.1.43",
-          "releaseName": "1.1.43",
-          "notes": "服务器 ID、登录流程和系统通知更新。\n\n- 登录页改为先填写并验证服务器 ID，验证通过后再显示账号登录表单。\n- 多开窗口时每个窗口单独记录服务器 ID，接口请求和长连接按发出请求的窗口带上对应的服务器 ID；已登录窗口的标题显示服务器 ID。\n- 系统通知按发出通知的窗口归属：点击通知唤起对应窗口，只打开这条通知对应的会话；不同窗口的通知互不关闭。托盘和程序坞的未读数按各窗口相加。\n- macOS 窗口恢复阴影边框。\n\n已通过 75 项单元测试、32 项桌面端启动测试、生产构建和 Windows 打包程序启动检查；Mac 本地包已在 Apple 芯片 Mac 上安装启动检查。\n\nSource branch: main\nSource commit: 70b454de30e0c53b3c2d5c800c57dbb820cc80a6\nBuild time: 2026-12-14 19:21:00 JST\n\n- `YunXiaoLiao-1.1.43-x64.dmg`\n- `YunXiaoLiao-Setup-1.1.43-x64.zip`\n",
-          "file": "YunXiaoLiao-Setup-1.1.43-x64.zip",
-          "size": 193072051,
-          "downloadCount": 1,
-          "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.43/YunXiaoLiao-Setup-1.1.43-x64.zip"
         }
       ],
       "showPlatformBundleIds": false,
-      "latestAt": "2026-12-14T11:34:14Z"
+      "latestAt": "2026-12-15T01:54:24Z"
     },
     {
       "id": "com.tfsystem.cn",
@@ -150,7 +174,7 @@
           "notes": "移动端自动打包产物,分发页:https://xiaoli55979.github.io/ipa_install/",
           "file": "TFSystem-mobile_6.ipa",
           "size": 654672,
-          "downloadCount": 205,
+          "downloadCount": 207,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/tf-system-mobile-6/TFSystem-mobile_6.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.tfsystem.cn-tf-system-mobile-6.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.tfsystem.cn-tf-system-mobile-6.plist"
@@ -166,7 +190,7 @@
           "notes": "移动端自动打包产物,分发页:https://xiaoli55979.github.io/ipa_install/",
           "file": "TFSystem-mobile_6.apk",
           "size": 4416759,
-          "downloadCount": 216,
+          "downloadCount": 218,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/tf-system-mobile-6/TFSystem-mobile_6.apk"
         },
         {
@@ -178,7 +202,7 @@
           "notes": "移动端 Android 打包产物。",
           "file": "TFSystem-mobile_3.apk",
           "size": 4308790,
-          "downloadCount": 252,
+          "downloadCount": 254,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/tf-system-mobile-3/TFSystem-mobile_3.apk"
         }
       ],
@@ -266,7 +290,7 @@
           "notes": "桌面端自动打包产物,包含 macOS 和 Windows 版本。分发页:https://xiaoli55979.github.io/ipa_install/",
           "file": "TFSystem-desktop_1.2.0-x64.exe",
           "size": 99273835,
-          "downloadCount": 8,
+          "downloadCount": 10,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/tf-system-desktop-1.2.0/TFSystem-desktop_1.2.0-x64.exe"
         },
         {
@@ -311,7 +335,7 @@
           "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
           "file": "quickchat-mobile_1.0.9.ipa",
           "size": 43191866,
-          "downloadCount": 154,
+          "downloadCount": 156,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-quickchat-mobile-1.0.9.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-quickchat-mobile-1.0.9.plist"
@@ -325,7 +349,7 @@
           "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
           "file": "quickchat-mobile_1.0.6.ipa",
           "size": 48595622,
-          "downloadCount": 185,
+          "downloadCount": 187,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.quickchat.cn.dev-__-mobile-1.0.6.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.quickchat.cn.dev-__-mobile-1.0.6.plist"
@@ -341,7 +365,7 @@
           "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.13\n\n- `quickchat-mobile_1.0.13.apk`\n\n构建时间: 2026-11-30 23:22:50 JST",
           "file": "quickchat-mobile_1.0.13.apk",
           "size": 173066076,
-          "downloadCount": 11,
+          "downloadCount": 13,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.13/quickchat-mobile_1.0.13.apk"
         },
         {
@@ -353,7 +377,7 @@
           "notes": "Distribution-Group-ID: quickchat\n\n自动发布 quickchat-mobile-1.0.9\n\n- `quickchat-mobile_1.0.9.ipa`\n- `quickchat-mobile_1.0.9.apk`\n\n构建时间: 2026-08-20 19:51:04 JST",
           "file": "quickchat-mobile_1.0.9.apk",
           "size": 168088303,
-          "downloadCount": 153,
+          "downloadCount": 155,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/quickchat-mobile-1.0.9/quickchat-mobile_1.0.9.apk"
         },
         {
@@ -365,7 +389,7 @@
           "notes": "Distribution-Group-ID: quickchat\n\n自动发布 快聊-mobile-1.0.6\n\n- `快聊-mobile_1.0.6.ipa`\n- `快聊-mobile_1.0.6.apk`\n\n构建时间: 2026-07-19 22:39:40 JST",
           "file": "quickchat-mobile_1.0.6.apk",
           "size": 168038507,
-          "downloadCount": 194,
+          "downloadCount": 196,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/%E5%BF%AB%E8%81%8A-mobile-1.0.6/quickchat-mobile_1.0.6.apk"
         }
       ],
@@ -388,7 +412,7 @@
           "notes": "VERSION_CODE: 26112401\n\n---\n\n自动发布 808-mobile-7.2.15\n\n- `808-mobile_7.2.15_test.ipa`\n- `808-mobile_7.2.15_26112401.apk`\n\n构建时间: 2026-11-24 17:43:21 JST",
           "file": "808-mobile_7.2.15_test.ipa",
           "size": 52217369,
-          "downloadCount": 22,
+          "downloadCount": 24,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.15/808-mobile_7.2.15_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.jt8.cn-808-mobile-7.2.15.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.jt8.cn-808-mobile-7.2.15.plist"
@@ -402,7 +426,7 @@
           "notes": "自动发布 808-mobile-7.2.14\n\n- `808-mobile_7.2.14_test.ipa`\n- `808-mobile_7.2.14_26101701.apk`\n\n构建时间: 2026-10-17 21:11:44 JST",
           "file": "808-mobile_7.2.14_test.ipa",
           "size": 52181063,
-          "downloadCount": 38,
+          "downloadCount": 40,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.14/808-mobile_7.2.14_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.jt8.cn-808-mobile-7.2.14.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.jt8.cn-808-mobile-7.2.14.plist"
@@ -416,7 +440,7 @@
           "notes": "自动发布 808-mobile-7.2.13\n\n- `808-mobile_7.2.13_test.ipa`\n- `808-mobile_7.2.13_26101502.apk`\n\n构建时间: 2026-10-15 18:00:15 JST",
           "file": "808-mobile_7.2.13_test.ipa",
           "size": 52181201,
-          "downloadCount": 37,
+          "downloadCount": 39,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.13/808-mobile_7.2.13_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.jt8.cn-808-mobile-7.2.13.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.jt8.cn-808-mobile-7.2.13.plist"
@@ -432,7 +456,7 @@
           "notes": "VERSION_CODE: 26112401\n\n---\n\n自动发布 808-mobile-7.2.15\n\n- `808-mobile_7.2.15_test.ipa`\n- `808-mobile_7.2.15_26112401.apk`\n\n构建时间: 2026-11-24 17:43:21 JST",
           "file": "808-mobile_7.2.15_26112401.apk",
           "size": 91460963,
-          "downloadCount": 24,
+          "downloadCount": 26,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.15/808-mobile_7.2.15_26112401.apk"
         },
         {
@@ -444,7 +468,7 @@
           "notes": "自动发布 808-mobile-7.2.14\n\n- `808-mobile_7.2.14_test.ipa`\n- `808-mobile_7.2.14_26101701.apk`\n\n构建时间: 2026-10-17 21:11:44 JST",
           "file": "808-mobile_7.2.14_26101701.apk",
           "size": 165197423,
-          "downloadCount": 35,
+          "downloadCount": 37,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.14/808-mobile_7.2.14_26101701.apk"
         },
         {
@@ -456,7 +480,7 @@
           "notes": "自动发布 808-mobile-7.2.13\n\n- `808-mobile_7.2.13_test.ipa`\n- `808-mobile_7.2.13_26101502.apk`\n\n构建时间: 2026-10-15 18:00:15 JST",
           "file": "808-mobile_7.2.13_26101502.apk",
           "size": 165197423,
-          "downloadCount": 40,
+          "downloadCount": 42,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/808-mobile-7.2.13/808-mobile_7.2.13_26101502.apk"
         }
       ],
@@ -480,7 +504,7 @@
           "notes": "更新松墨界面和模块，恢复环境切换入口，修复二维码保存、折叠屏布局和网络线路异常。\n",
           "file": "YunXiaoLiao-mobile_1.1.65.apk",
           "size": 72133439,
-          "downloadCount": 30,
+          "downloadCount": 32,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.65/YunXiaoLiao-mobile_1.1.65.apk"
         },
         {
@@ -492,7 +516,7 @@
           "notes": "自动发布 YunXiaoLiao-mobile-1.1.64\n\n- `YunXiaoLiao-mobile_1.1.64_test.ipa`\n- `YunXiaoLiao-mobile_1.1.64.apk`\n\n构建时间: 2026-09-23 20:04:02 JST",
           "file": "YunXiaoLiao-mobile_1.1.64.apk",
           "size": 136179771,
-          "downloadCount": 114,
+          "downloadCount": 116,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.64/YunXiaoLiao-mobile_1.1.64.apk"
         },
         {
@@ -504,7 +528,7 @@
           "notes": "自动发布 YunXiaoLiao-mobile-1.1.62\n\n- `YunXiaoLiao-mobile_1.1.62_test.ipa`\n- `YunXiaoLiao-mobile_1.1.62.apk`\n\n构建时间: 2026-09-19 23:18:58 JST",
           "file": "YunXiaoLiao-mobile_1.1.62.apk",
           "size": 135917547,
-          "downloadCount": 114,
+          "downloadCount": 116,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.62/YunXiaoLiao-mobile_1.1.62.apk"
         }
       ],
@@ -527,7 +551,7 @@
           "notes": "更新松墨界面和模块，恢复环境切换入口，修复二维码保存、折叠屏布局和网络线路异常。\n",
           "file": "YunXiaoLiao-mobile_1.1.65_test.ipa",
           "size": 41959712,
-          "downloadCount": 27,
+          "downloadCount": 35,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.65/YunXiaoLiao-mobile_1.1.65_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.imtest.cn-YunXiaoLiao-mobile-1.1.65.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.imtest.cn-YunXiaoLiao-mobile-1.1.65.plist"
@@ -541,7 +565,7 @@
           "notes": "自动发布 YunXiaoLiao-mobile-1.1.64\n\n- `YunXiaoLiao-mobile_1.1.64_test.ipa`\n- `YunXiaoLiao-mobile_1.1.64.apk`\n\n构建时间: 2026-09-23 20:04:02 JST",
           "file": "YunXiaoLiao-mobile_1.1.64_test.ipa",
           "size": 41699352,
-          "downloadCount": 93,
+          "downloadCount": 96,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.64/YunXiaoLiao-mobile_1.1.64_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.imtest.cn-YunXiaoLiao-mobile-1.1.64.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.imtest.cn-YunXiaoLiao-mobile-1.1.64.plist"
@@ -555,7 +579,7 @@
           "notes": "自动发布 YunXiaoLiao-mobile-1.1.62\n\n- `YunXiaoLiao-mobile_1.1.62_test.ipa`\n- `YunXiaoLiao-mobile_1.1.62.apk`\n\n构建时间: 2026-09-19 23:18:58 JST",
           "file": "YunXiaoLiao-mobile_1.1.62_test.ipa",
           "size": 41614925,
-          "downloadCount": 105,
+          "downloadCount": 107,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/YunXiaoLiao-mobile-1.1.62/YunXiaoLiao-mobile_1.1.62_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.imtest.cn-YunXiaoLiao-mobile-1.1.62.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.imtest.cn-YunXiaoLiao-mobile-1.1.62.plist"
@@ -581,7 +605,7 @@
           "notes": "VERSION_CODE: 26102801\n\n---\n\n自动发布 988-mobile-7.2.15\n\n- `988-mobile_7.2.15_test.ipa`\n- `988-mobile_7.2.15_26102801.apk`\n\n构建时间: 2026-10-28 23:19:49 JST",
           "file": "988-mobile_7.2.15_test.ipa",
           "size": 50137503,
-          "downloadCount": 27,
+          "downloadCount": 29,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.15/988-mobile_7.2.15_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.lianfu.cn-988-mobile-7.2.15.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.lianfu.cn-988-mobile-7.2.15.plist"
@@ -595,7 +619,7 @@
           "notes": "VERSION_CODE: 26102701\n\n---\n\n自动发布 988-mobile-7.2.14\n\n- `988-mobile_7.2.14_test.ipa`\n- `988-mobile_7.2.14_26102701.apk`\n\n构建时间: 2026-10-27 15:56:00 JST",
           "file": "988-mobile_7.2.14_test.ipa",
           "size": 50146615,
-          "downloadCount": 24,
+          "downloadCount": 26,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.14/988-mobile_7.2.14_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.lianfu.cn-988-mobile-7.2.14.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.lianfu.cn-988-mobile-7.2.14.plist"
@@ -609,7 +633,7 @@
           "notes": "自动发布 988-mobile-7.2.13\n\n- `988-mobile_7.2.13_test.ipa`\n- `988-mobile_7.2.13_26101701.apk`\n\n构建时间: 2026-10-17 21:18:34 JST",
           "file": "988-mobile_7.2.13_test.ipa",
           "size": 50105619,
-          "downloadCount": 32,
+          "downloadCount": 34,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.13/988-mobile_7.2.13_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.lianfu.cn-988-mobile-7.2.13.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.lianfu.cn-988-mobile-7.2.13.plist"
@@ -625,7 +649,7 @@
           "notes": "VERSION_CODE: 26102801\n\n---\n\n自动发布 988-mobile-7.2.15\n\n- `988-mobile_7.2.15_test.ipa`\n- `988-mobile_7.2.15_26102801.apk`\n\n构建时间: 2026-10-28 23:19:49 JST",
           "file": "988-mobile_7.2.15_26102801.apk",
           "size": 89065711,
-          "downloadCount": 23,
+          "downloadCount": 25,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.15/988-mobile_7.2.15_26102801.apk"
         },
         {
@@ -637,7 +661,7 @@
           "notes": "VERSION_CODE: 26102701\n\n---\n\n自动发布 988-mobile-7.2.14\n\n- `988-mobile_7.2.14_test.ipa`\n- `988-mobile_7.2.14_26102701.apk`\n\n构建时间: 2026-10-27 15:56:00 JST",
           "file": "988-mobile_7.2.14_26102701.apk",
           "size": 162941731,
-          "downloadCount": 25,
+          "downloadCount": 27,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.14/988-mobile_7.2.14_26102701.apk"
         },
         {
@@ -649,7 +673,7 @@
           "notes": "自动发布 988-mobile-7.2.13\n\n- `988-mobile_7.2.13_test.ipa`\n- `988-mobile_7.2.13_26101701.apk`\n\n构建时间: 2026-10-17 21:18:34 JST",
           "file": "988-mobile_7.2.13_26101701.apk",
           "size": 162794275,
-          "downloadCount": 33,
+          "downloadCount": 35,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/988-mobile-7.2.13/988-mobile_7.2.13_26101701.apk"
         }
       ],
@@ -672,7 +696,7 @@
           "notes": "自动发布 234-mobile-2-7.2.10\n\n- `234-mobile-2_7.2.10_test.ipa`\n- `234-mobile-2_7.2.10_26101701.apk`\n\n构建时间: 2026-10-17 20:49:25 JST",
           "file": "234-mobile-2_7.2.10_test.ipa",
           "size": 49317090,
-          "downloadCount": 37,
+          "downloadCount": 39,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/234-mobile-2-7.2.10/234-mobile-2_7.2.10_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.ams.com.cn-234-mobile-2-7.2.10.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.ams.com.cn-234-mobile-2-7.2.10.plist"
@@ -686,7 +710,7 @@
           "notes": "自动发布 234-mobile-2-7.2.9\n\n- `234-mobile-2_7.2.9_test.ipa`\n- `234-mobile-2_7.2.9_26101501.apk`\n\n构建时间: 2026-10-15 17:36:44 JST",
           "file": "234-mobile-2_7.2.9_test.ipa",
           "size": 49317268,
-          "downloadCount": 36,
+          "downloadCount": 38,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/234-mobile-2-7.2.9/234-mobile-2_7.2.9_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.ams.com.cn-234-mobile-2-7.2.9.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.ams.com.cn-234-mobile-2-7.2.9.plist"
@@ -702,7 +726,7 @@
           "notes": "自动发布 234-mobile-2-7.2.10\n\n- `234-mobile-2_7.2.10_test.ipa`\n- `234-mobile-2_7.2.10_26101701.apk`\n\n构建时间: 2026-10-17 20:49:25 JST",
           "file": "234-mobile-2_7.2.10_26101701.apk",
           "size": 182792602,
-          "downloadCount": 38,
+          "downloadCount": 40,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/234-mobile-2-7.2.10/234-mobile-2_7.2.10_26101701.apk"
         },
         {
@@ -714,7 +738,7 @@
           "notes": "自动发布 234-mobile-2-7.2.9\n\n- `234-mobile-2_7.2.9_test.ipa`\n- `234-mobile-2_7.2.9_26101501.apk`\n\n构建时间: 2026-10-15 17:36:44 JST",
           "file": "234-mobile-2_7.2.9_26101501.apk",
           "size": 182792602,
-          "downloadCount": 42,
+          "downloadCount": 44,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/234-mobile-2-7.2.9/234-mobile-2_7.2.9_26101501.apk"
         }
       ],
@@ -737,7 +761,7 @@
           "notes": "自动发布 50-mobile-7.2.16\n\n- `50-mobile_7.2.16_test.ipa`\n- `50-mobile_7.2.16_26101702.apk`\n\n构建时间: 2026-10-17 20:38:44 JST",
           "file": "50-mobile_7.2.16_test.ipa",
           "size": 53828568,
-          "downloadCount": 50,
+          "downloadCount": 52,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/50-mobile-7.2.16/50-mobile_7.2.16_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.wlp.com.cn-50-mobile-7.2.16.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.wlp.com.cn-50-mobile-7.2.16.plist"
@@ -751,7 +775,7 @@
           "notes": "自动发布 50-mobile-7.2.15\n\n- `50-mobile_7.2.15_test.ipa`\n- `50-mobile_7.2.15_26101701.apk`\n\n构建时间: 2026-10-17 20:11:07 JST",
           "file": "50-mobile_7.2.15_test.ipa",
           "size": 53825309,
-          "downloadCount": 37,
+          "downloadCount": 39,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/50-mobile-7.2.15/50-mobile_7.2.15_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.wlp.com.cn-50-mobile-7.2.15.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.wlp.com.cn-50-mobile-7.2.15.plist"
@@ -767,7 +791,7 @@
           "notes": "自动发布 50-mobile-7.2.16\n\n- `50-mobile_7.2.16_test.ipa`\n- `50-mobile_7.2.16_26101702.apk`\n\n构建时间: 2026-10-17 20:38:44 JST",
           "file": "50-mobile_7.2.16_26101702.apk",
           "size": 187075831,
-          "downloadCount": 52,
+          "downloadCount": 54,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/50-mobile-7.2.16/50-mobile_7.2.16_26101702.apk"
         },
         {
@@ -779,7 +803,7 @@
           "notes": "自动发布 50-mobile-7.2.15\n\n- `50-mobile_7.2.15_test.ipa`\n- `50-mobile_7.2.15_26101701.apk`\n\n构建时间: 2026-10-17 20:11:07 JST",
           "file": "50-mobile_7.2.15_26101701.apk",
           "size": 187075831,
-          "downloadCount": 35,
+          "downloadCount": 37,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/50-mobile-7.2.15/50-mobile_7.2.15_26101701.apk"
         }
       ],
@@ -802,7 +826,7 @@
           "notes": "自动发布 1.1.15\r\n\r\n- `flutter_chat_support_example_1.1.15_test.ipa`\r\n- `flutter_chat_support_example_1.1.15.apk`\r\n\r\n构建时间: 2026-04-25 17:15:45 JST",
           "file": "flutter_chat_support_example_1.1.15_test.ipa",
           "size": 21333045,
-          "downloadCount": 459,
+          "downloadCount": 461,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.15/flutter_chat_support_example_1.1.15_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.flutterChatSupport-1.1.15.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.flutterChatSupport-1.1.15.plist"
@@ -816,7 +840,7 @@
           "notes": "自动发布 1.1.14\n\n- `flutter_chat_support_example_1.1.14_test.ipa`\n- `flutter_chat_support_example_1.1.14.apk`\n\n构建时间: 2026-04-25 13:24:32 JST",
           "file": "flutter_chat_support_example_1.1.14_test.ipa",
           "size": 21302130,
-          "downloadCount": 460,
+          "downloadCount": 462,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.14/flutter_chat_support_example_1.1.14_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.flutterChatSupport-1.1.14.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.flutterChatSupport-1.1.14.plist"
@@ -830,7 +854,7 @@
           "notes": "自动发布 1.1.13\n\n- `flutter_chat_support_example_1.1.13_test.ipa`\n- `flutter_chat_support_example_1.1.13.apk`\n\n构建时间: 2026-04-25 13:20:38 JST",
           "file": "flutter_chat_support_example_1.1.13_test.ipa",
           "size": 21302175,
-          "downloadCount": 461,
+          "downloadCount": 463,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.13/flutter_chat_support_example_1.1.13_test.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.flutterChatSupport-1.1.13.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.flutterChatSupport-1.1.13.plist"
@@ -846,7 +870,7 @@
           "notes": "自动发布 chat_support-1.1.23\n\n- `chat_support_1.1.23.apk`\n\n构建时间: 2026-07-10 22:04:20 JST",
           "file": "chat_support_1.1.23.apk",
           "size": 108948695,
-          "downloadCount": 234,
+          "downloadCount": 236,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/chat_support-1.1.23/chat_support_1.1.23.apk"
         },
         {
@@ -858,7 +882,7 @@
           "notes": "自动发布 chat_support-1.1.22\n\n- `chat_support_1.1.22.apk`\n\n构建时间: 2026-07-09 11:07:35 JST",
           "file": "chat_support_1.1.22.apk",
           "size": 108883159,
-          "downloadCount": 240,
+          "downloadCount": 242,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/chat_support-1.1.22/chat_support_1.1.22.apk"
         },
         {
@@ -870,7 +894,7 @@
           "notes": "自动发布 chat_support-1.1.21\n\n- `chat_support_1.1.21.apk`\n\n构建时间: 2026-07-09 10:55:30 JST",
           "file": "chat_support_1.1.21.apk",
           "size": 108866775,
-          "downloadCount": 238,
+          "downloadCount": 240,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/chat_support-1.1.21/chat_support_1.1.21.apk"
         }
       ],
@@ -893,7 +917,7 @@
           "notes": "3636-mobile-5.6.13",
           "file": "0708c535-5.6.12.3-resigned.ipa",
           "size": 88470734,
-          "downloadCount": 234,
+          "downloadCount": 236,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/3636-mobile-5.6.13/0708c535-5.6.12.3-resigned.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.kc535.eg.260607-3636-mobile-5.6.13.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.kc535.eg.260607-3636-mobile-5.6.13.plist"
@@ -907,7 +931,7 @@
           "notes": "3636-mobile-5.6.12",
           "file": "0708c535-5.6.12.3-noext.ipa",
           "size": 82795461,
-          "downloadCount": 237,
+          "downloadCount": 239,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/3636-mobile-5.6.12/0708c535-5.6.12.3-noext.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.kc535.eg.260607-3636-mobile-5.6.12.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.kc535.eg.260607-3636-mobile-5.6.12.plist"
@@ -934,7 +958,7 @@
           "notes": "自动发布 jiliao-mobile-7.0.3\n\n- `jiliao-mobile_7.0.3_26062004.apk`\n\n构建时间: 2026-06-20 21:46:47 JST",
           "file": "jiliao-mobile_7.0.3_26062004.apk",
           "size": 165475236,
-          "downloadCount": 272,
+          "downloadCount": 274,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/jiliao-mobile-7.0.3/jiliao-mobile_7.0.3_26062004.apk"
         }
       ],
@@ -957,7 +981,7 @@
           "notes": "d2A102bnD_2_3_0514",
           "file": "d2A102bnD_2_3_0514-resigned.ipa",
           "size": 118194354,
-          "downloadCount": 424,
+          "downloadCount": 426,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/d2A102bnD_2_3_0514/d2A102bnD_2_3_0514-resigned.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.ttm.sport.cn-d2A102bnD_2_3_0514.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.ttm.sport.cn-d2A102bnD_2_3_0514.plist"
@@ -971,7 +995,7 @@
           "notes": "",
           "file": "ICue5aque_2_3_0123-resigned.ipa",
           "size": 117611918,
-          "downloadCount": 427,
+          "downloadCount": 429,
           "downloadUrl": "https://github.com/xiaoli55979/ipa_install/releases/download/1.1.22/ICue5aque_2_3_0123-resigned.ipa",
           "manifestUrl": "https://xiaoli55979.github.io/ipa_install/manifest/com.ttm.sport.cn-1.1.22.plist",
           "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fxiaoli55979.github.io%2Fipa_install%2Fmanifest%2Fcom.ttm.sport.cn-1.1.22.plist"
